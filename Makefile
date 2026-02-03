@@ -1,29 +1,21 @@
-##
 ## EPITECH PROJECT, 2025
-## Makefile
+## my_sudo
 ## File description:
-## setting_up
+## Makefile for my_sudo project
 ##
 
-##
-## EPITECH PROJECT, 2025
-## makefile
-## File description:
-## makefile
-##
+NAME = setting_up
 
-SRC =   src/readfile.c \
-        src/main.c  \
-        src/bit_to.c    \
-        src/algo.c  \
-
-CC = epiclang
-
-CFLAGS += -g
+SRC =	src/main.c \
+		src/bit_to.c	\
+		src/readfile.c	\
+		src/algo.c
 
 OBJ = $(SRC:.c=.o)
 
-NAME = setting_up
+CC = epiclang
+
+CFLAGS = -Wall -Wextra -I./include
 
 LIB_DIR = lib/my
 LIB = $(LIB_DIR)/libmy.a
@@ -31,14 +23,15 @@ LIB = $(LIB_DIR)/libmy.a
 all: $(NAME)
 
 $(NAME): $(OBJ)
-	$(MAKE) -C $(LIB_DIR)
-	$(CC) -g $(OBJ) -o $(NAME) $(LIB)
+		$(MAKE) -C $(LIB_DIR)
+		$(CC) $(OBJ) -o $(NAME) $(LIB)
 clean:
-	rm -f $(OBJ)
+		rm -f $(OBJ)
+		$(MAKE) -C $(LIB_DIR) clean
 
 fclean: clean
-	rm -f $(NAME)
-	$(MAKE) -C $(LIB_DIR) fclean
+		rm -f $(NAME)
+		$(MAKE) -C $(LIB_DIR) fclean
 
 re: fclean all
 

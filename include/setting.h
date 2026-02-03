@@ -25,5 +25,6 @@ char *readfile(char *argv);
 char **map1(char *c);
 char **convert_map_to_bits(char **map);
 char **indienprocess(char **map);
+char **highmap(char **map);
 
 #endif

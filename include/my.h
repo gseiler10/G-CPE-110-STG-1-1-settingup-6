@@ -46,9 +46,6 @@ void print_float(va_list, const char *);
 void print_percent(va_list, const char *);
 int get_flags(int ac, char **av);
 char **my_str_to_word_array(const char *str);
-static char *copy_word(const char *src, int *index);
-static int count_words(const char *str);
-static int delimiter(char c);
 char *my_strcat(char *dest, const char *src);
 
 #endif
