@@ -26,5 +26,6 @@ char **map1(char *c);
 char **convert_map_to_bits(char **map);
 char **indienprocess(char **map);
 char **highmap(char **map);
+char **generate_map(char *nb, char *pat);
 
 #endif

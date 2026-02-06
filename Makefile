@@ -9,7 +9,8 @@ NAME = setting_up
 SRC =	src/main.c \
 		src/bit_to.c	\
 		src/readfile.c	\
-		src/algo.c
+		src/algo.c	\
+		src/generateur.c
 
 OBJ = $(SRC:.c=.o)
 
